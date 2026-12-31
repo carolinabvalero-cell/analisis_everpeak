@@ -1,5 +1,5 @@
 # EverPeak - Análisis estadístico de datos
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carolinabvalero-cell/everpeak-analysis/blob/main/everpeak_analysis.ipynb)
 ## Descripción del proyecto
 Este proyecto tiene como objetivo analizar los datos de ventas de EverPeak para identificar patrones de compra y generar información útil para la toma de decisiones del negocio.
 
